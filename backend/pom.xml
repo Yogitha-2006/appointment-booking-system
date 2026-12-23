@@ -19,7 +19,7 @@
     <description>Spring Boot REST API for the Appointment Booking Management System</description>
 
     <properties>
-        <java.version>25</java.version>
+        <java.version>21</java.version>
         <jjwt.version>0.12.6</jjwt.version>
     </properties>
 
